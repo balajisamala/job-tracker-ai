@@ -1,0 +1,28 @@
+<h2>Welcome, {{ username }} 👋</h2>
+
+<a href="/add-job"><button>Add Job</button></a>
+<a href="/logout"><button>Logout</button></a>
+
+<h3>Your Job Applications</h3>
+
+{% if jobs %}
+<table border="1" cellpadding="8">
+    <tr>
+        <th>Company</th>
+        <th>Role</th>
+        <th>Status</th>
+        <th>Date</th>
+    </tr>
+
+    {% for job in jobs %}
+    <tr>
+        <td>{{ job.company }}</td>
+        <td>{{ job.role }}</td>
+        <td>{{ job.status }}</td>
+        <td>{{ job.applied_date }}</td>
+    </tr>
+    {% endfor %}
+</table>
+{% else %}
+<p>No jobs added yet.</p>
+{% endif %}

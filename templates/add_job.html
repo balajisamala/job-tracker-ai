@@ -1,0 +1,24 @@
+<h2>Add Job</h2>
+
+<form method="POST">
+    Company:<br>
+    <input type="text" name="company" required><br><br>
+
+    Role:<br>
+    <input type="text" name="role" required><br><br>
+
+    Status:<br>
+    <select name="status">
+        <option value="Applied">Applied</option>
+        <option value="Interview">Interview</option>
+        <option value="Rejected">Rejected</option>
+        <option value="Offer">Offer</option>
+    </select><br><br>
+
+    Applied Date:<br>
+    <input type="date" name="applied_date" required><br><br>
+
+    <button type="submit">Save</button>
+</form>
+
+<a href="/dashboard">Back</a>
